@@ -8,7 +8,7 @@ http://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv7/master.m3u8
 #EXTINF:-1 tvg-logo="http://s129136.cdn.mytvnet.vn/vimages/69/92/28/83/3b/b0/69283-phtvththao-channel-unkn.png",HTV Thể Thao
 https://tv.vietanhtv.top/vieon/vieon.php?id=htv-the-thao
 #EXTINF:-1 tvg-logo="http://s129136.cdn.mytvnet.vn/vimages/10/03/30/0b/b7/7a/1030b-phtv4-channel-unkn.png",HTV4
-http://freem3u.xyz/api/live/play.m3u8?vid=9
+https://tv.vietanhtv.top/vieon/vieon.php?id=htv-key
 #EXTINF:-1 tvg-logo="http://s129144.cdn.mytvnet.vn/vimages/e9/9e/e5/54/40/01/e9e54-ponsportshd-channel-unkn.png",ON Sports
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3d73b3a9b89462ebf7911004ea3b3b9:2e547a81ff90aa02648cb9e3f79e7339
@@ -52,9 +52,9 @@ http://livevlisctcdnw.seenow.vn/mean/VTV5_TN/manifest.mpd
 #EXTINF:-1 tvg-logo="http://s72135.cdn.mytvnet.vn/vimages/d3/35/5e/e2/26/62/d35e2-pvtv9hd-channel-unkn.png",VTV9
 http://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv9/master.m3u8
 #EXTINF:-1 tvg-logo="http://s128199.cdn.mytvnet.vn/vimages/8c/ce/ee/e7/79/98/8cee7-phtv1hd-channel-unkn.png",HTV1
-http://freem3u.xyz/api/live/play.m3u8?vid=190
+https://tv.vietanhtv.top/vieon/vieon.php?id=htv1
 #EXTINF:-1 tvg-logo="http://s129136.cdn.mytvnet.vn/vimages/65/5a/a5/51/11/13/65a51-phtv7hd-channel-unkn.png",HTV7
-http://freem3u.xyz/api/live/play.m3u8?vid=193
+https://tv.vietanhtv.top/vieon/vieon.php?id=htv7-hd
 #EXTINF:-1 tvg-logo="http://s129136.cdn.mytvnet.vn/vimages/64/4e/ee/ef/fa/a7/64eef-phtv9hd-channel-unkn.png",HTV9
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
